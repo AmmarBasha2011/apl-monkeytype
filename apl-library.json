@@ -1,20 +1,20 @@
 {
-  "name": "monkeytype",
-  "package": "MonkeyType",
-  "version": "1.0.0",
-  "title": "مكتبة monkeytype — مكتبة monkeytype للغة APL للغة APL",
-  "description": "مكتبة monkeytype للغة APL. كلمات عربية للغة APL تلف حزمة monkeytype.",
-  "entry": "monkeytype_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "MonkeyType"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "monkeytype"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-monkeytype"
+ "name": "monkeytype",
+ "package": "MonkeyType",
+ "version": "1.0.0",
+ "title": "مكتبة monkeytype للغة APL",
+ "description": "مكتبة monkeytype للغة APL. كلمات عربية للغة APL تلف حزمة monkeytype.",
+ "entry": "monkeytype_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "MonkeyType"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "monkeytype"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-monkeytype"
 }
