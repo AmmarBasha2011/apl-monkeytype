@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة monkeytype للغة APL
 
 مكتبة monkeytype للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `monkeytype`.
